@@ -1,0 +1,8 @@
+1/ Qui a créé grep, quand et pourquoi ce nom ?
+Grep à été créé par Ken Thompson en 1973.
+Historiquement, le nom provient de l'une des commandes de l'éditeur
+de texte ed disponible sur UNIX, dont la syntaxe est :
+   :g/re/p
+
+2/ Comment chercher plusieurs motifs simultanément avec grep ?
+Avec l'option -E puis des | entre les motifs ou avec -e entre chaque motifs 
