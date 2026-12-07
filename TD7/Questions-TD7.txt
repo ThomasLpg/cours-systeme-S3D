@@ -1,0 +1,25 @@
+1/quelles sont les classes à importer pour utiliser la bibliothèque des expressions régulières ?
+java.util.regex.Matcher;
+java.util.regex.Pattern;
+
+2/que doit-on faire pour utiliser une expression régulière ?
+
+Importer le package standard
+
+Compiler l'expression régulière
+
+Créer un Matcher et lancer la recherche
+
+
+3/à partir de Java 1.4, les chaînes ont été étendues par le pattern matching sur des expressions régulières ;
+il y a donc d'une part la bibliothèque regex, et la méthode matches des chaînes ;
+précisez ces deux moyens d'utiliser les expressions régulières ;
+
+Les méthodes intégrées à String
+La bibliothèque java.util.regex
+
+
+
+1er lien : classe java qui execute des expressions régulieres sur une chaine de caractère.
+
+
