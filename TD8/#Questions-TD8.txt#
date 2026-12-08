@@ -1,0 +1,28 @@
+    qu'est-ce qu'une FSM ?
+FSM = Finit State MAchine : modèle automatique de calcul 
+
+    qu'est-ce qu'un DFA ?
+DFA = Deterministe Finite Automaton : automate finit dans lequel, pour chaque état et chaque symbole d'entrée possible, il y a une seule transition définie 
+
+    qu'est-ce qu'un NFA ?
+Nondeterministic Finite Automaton : Automate où un même état et symbole peuvent mener à plusieurs transitions possibles, aucune, ou à des transitions sans lecture.
+
+    qu'est-ce qu'un AFD ?
+Automate Fini Déterministe : Équivalent français exact du DFA, où le chemin de calcul est unique pour tout mot donné.
+.
+
+    quels sont les cinq composants de la définition d'un automate ?
+Ensemble fini d'états (Q),
+alphabet d'entrée (Σ),
+fonction de transition (δ),
+état initial (q0​) et
+ensemble des états acceptants (F).
+
+    que sont les machines de Moore et de Mealy ? quel est le lien avec les automates ?
+Automates finis avec sortie: La sortie dépend uniquement de l'état courant chez Moore, mais de l'état ET de l'entrée chez Mealy.
+
+    qu'est-ce qu'un automate non déterministe ?
+Automate autorisant plusieurs choix à une étape donnée, ce qui revient à explorer plusieurs chemins en parallèle.
+
+    qu'est-ce qu'un automate accepte ?
+Des mots: Un mot est accepté si au moins un chemin de lecture mène de l'état initial à un état acceptant.
