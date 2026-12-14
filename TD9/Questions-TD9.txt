@@ -1,0 +1,6 @@
+De quoi a-t-on besoin pour programmer un automate en C ?
+
+Pour programmer un automate en C, il faut un matériel compatible 
+(automate ouvert ou contrôleur acceptant le C), un environnement
+ de développement adapté (IDE, compilateur croisé et outils de transfert) 
+ et une gestion rigoureuse du temps réel et des entrées/sorties
